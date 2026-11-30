@@ -73,6 +73,7 @@ packages:
     - "iterm2"
     - "maccy"
     - "mockoon"
+    - "moom"
     - "ngrok"
     - "orbstack"
     - "postman"
@@ -81,8 +82,6 @@ packages:
     - "windows-app"
     - "zed@preview"
     mas:
-    - name: "Moom Classic"
-      id: "419330170"
     - name: "Numbers"
       id: "361304891"
     - name: "Xcode"
