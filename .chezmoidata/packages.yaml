@@ -92,13 +92,12 @@ packages:
 
   work:
     taps:
-    - "chainguard-dev/tap/chainctl"
     - "sourcegraph/src-cli"
     brews:
     - "argocd"
     - "awscli"
     - "blackbox"
-    - "chainctl"
+    - "chainguard-dev/tap/chainctl"
     - "coder"
     - "doppler"
     - "fnm"
