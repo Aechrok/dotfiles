@@ -47,6 +47,7 @@ packages:
     - "pkgconf"
     - "python@3.11"
     - "python@3.14"
+    - "rex"
     - "rust"
     - "s3cmd"
     - "sshpass"
@@ -92,12 +93,12 @@ packages:
 
   work:
     taps:
+    - "chainguard-dev/tap"
     - "sourcegraph/src-cli"
     brews:
     - "argocd"
     - "awscli"
     - "blackbox"
-    - "chainguard-dev/tap/chainctl"
     - "coder"
     - "doppler"
     - "fnm"
@@ -107,6 +108,7 @@ packages:
     - "virtctl"
     casks:
     - "azure-cli"
+    - "chainguard-dev/tap/chainctl"
     - "codex"
     - "codex-app"
     - "firefox"

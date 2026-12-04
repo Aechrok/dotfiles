@@ -8,9 +8,9 @@ echo "Initial Setup: macOS"
 # Setup zsh shell
 echo "> Using zsh shell"
 
-if [ "$SHELL" != "/usr/local/bin/zsh" ]; then
-    echo /usr/local/bin/zsh | sudo tee -a /etc/shells
-    chsh -s /usr/local/bin/zsh
+if [ "$SHELL" != "/bin/zsh" ]; then
+    echo /bin/zsh | sudo tee -a /etc/shells
+    chsh -s /bin/zsh
 fi
 
 killall Finder &>/dev/null

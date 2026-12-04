@@ -1,5 +1,5 @@
 {{- $isWorkComputer := promptBoolOnce . "isWorkComputer" "Is this your work computer" -}}
-{{- $isCoderEnv := promptBoolOnce . "isCoderEnv" "Is this a coder environment" -}}
+{{- $isCoderEnv := promptBoolOnce . "isCoderEnv" "Is this a Linux environment" -}}
 
 {{- /* Hardware facts, captured once at `chezmoi init`. */ -}}
 {{- /* `trim` is mandatory: `output` keeps the trailing newline and `int` */ -}}
